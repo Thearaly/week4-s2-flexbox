@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flexbox Layout</title>
+  <style>
+
+body {
+  background: white;
+   height: 100vh; 
+   padding: 1rem;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  gap: 1rem;
+}
+
+.header {
+  background-color: #1e90ff;
+  color: white;
+  border-radius: 0.5em;
+  padding: 1rem;
+  flex-shrink: 0; 
+}
+.footer {
+  background-color: #4169e1;
+  color: white;
+  border-radius: 0.5em;
+  padding: 1rem;
+  flex-shrink: 0; 
+}
+.content {
+  display: flex;
+  gap: 1rem;
+  flex: 1; 
+}
+.main {
+  flex: 3;
+  background-color: #3cb371;
+  border-radius: 0.5rem;
+  display: flex;
+  padding: 1em;
+  flex-direction: column;
+}
+.main2 {
+    color: white;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space;
+  align-content: flex-start;
+  gap: 1rem;
+  
+}
+
+.item {
+  background-color: #2f8d59;
+  color: white;
+  border-radius: 0.5rem;
+  width: 100px;
+  padding: 1rem;
+  text-align: center;
+}
+
+.sidebar {
+  flex: 1;
+  display: flex;
+  background-color: #ff6347;
+  color: white;
+  padding-top: 2rem;
+  padding-left: 1rem;
+  border-radius: 0.5rem;
+}
+
+.footer {
+  background: #4285f4;
+  color: white;
+  padding: 1rem;
+  border-radius: 0.5rem;
+}
+
+
+  </style>
+
+</head>
+<body>
+  <div class="container">
+    <header class="header">header</header>
+    
+    <div class="content">
+      <main class="main">
+        <p class="main2">main</p>
+        <div class="grid">
+          <div class="item">item</div>
+          <div class="item">item</div>
+          <div class="item">item</div>
+          <div class="item">item</div>
+          <div class="item">item</div>
+          <div class="item">item</div>
+          <div class="item">item</div>
+          <div class="item">item</div>
+          <div class="item">item</div>
+          <div class="item">item</div>
+          <div class="item">item</div>
+        </div>
+      </main>
+      <sidebar class="sidebar">sidebar</sidebar>
+    </div>
+
+    <footer class="footer">footer</footer>
+  </div>
+</body>
+</html>
